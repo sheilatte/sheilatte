@@ -379,21 +379,6 @@
 <script type="module" src="js/script.js"></script>
 <script type="module" src="js/account-menu.js"></script>
 
-<div id="loginSuccessNotice" role="status" hidden>
-    Akun kamu sudah berhasil login.
-</div>
-
-<script>
-    if (sessionStorage.getItem("sheilatteLoginSuccess") === "1") {
-        const notice = document.getElementById("loginSuccessNotice");
-
-        if (notice) {
-            notice.hidden = false;
-        }
-
-        sessionStorage.removeItem("sheilatteLoginSuccess");
-    }
-</script>
 
 </body>
 
