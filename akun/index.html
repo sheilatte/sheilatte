@@ -427,7 +427,8 @@ import {
           password
         );
 
-        loginForm.reset();
+        sessionStorage.setItem("sheilatteLoginSuccess", "1");
+        window.location.href = "../index.html";
 
         showMessage("Login berhasil!", "success");
 
