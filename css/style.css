@@ -2902,3 +2902,104 @@ body.modal-open {
     }
 }
 
+
+/* PROFIL & PENGATURAN AKUN */
+
+.account-settings-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.account-settings-card {
+    position: relative;
+    background: #fffaf5;
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,.2);
+}
+
+.account-settings-card h2 {
+    color: #50352e;
+    margin-bottom: 8px;
+}
+
+.account-settings-card h3 {
+    color: #8b5e3c;
+    margin: 22px 0 12px;
+}
+
+.account-settings-card label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: 600;
+    color: #50352e;
+}
+
+.account-settings-card input,
+.account-settings-card textarea,
+.account-settings-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8c9bd;
+    border-radius: 8px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.account-settings-card textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.account-settings-card input:disabled {
+    background: #eee8e2;
+    color: #777;
+}
+
+.settings-close {
+    position: absolute;
+    right: 18px;
+    top: 12px;
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.settings-save {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 9px;
+    background: #70452f;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.settings-save:hover {
+    background: #50352e;
+}
+
+.settings-save:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+#settingsMessage {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
