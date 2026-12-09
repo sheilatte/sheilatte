@@ -274,7 +274,7 @@ const products = [
     {
         id: 11,
         name: "Lemon Tea",
-        category: "Tea",
+        category: "Non-Kopi",
         price: "Rp22.000",
         bestSeller: false,
         image: imagePath("lemon-tea.jpg"),
@@ -287,7 +287,7 @@ const products = [
     {
         id: 12,
         name: "Lychee Tea",
-        category: "Tea",
+        category: "Non-Kopi",
         price: "Rp24.000",
         bestSeller: false,
         image: imagePath("lychee-tea.jpg"),
@@ -300,7 +300,7 @@ const products = [
     {
         id: 13,
         name: "Peach Tea",
-        category: "Tea",
+        category: "Non-Kopi",
         price: "Rp24.000",
         bestSeller: false,
         image: imagePath("peach-tea.jpg"),
