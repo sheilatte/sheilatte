@@ -68,13 +68,17 @@ if (slot) {
   });
 
   onAuthStateChanged(auth, user => {
-    name.textContent = user ? (user.displayName || user.email?.split("@")[0] || "Customer") : "Akun";
-    about.hidden = !user;
-    changeOpen.hidden = !user;
-    logout.hidden = !user;
-    loginLink.hidden = !!user;
-  });
+    name.textContent = user
+        ? (user.displayName || user.email?.split("@")[0] || "Customer")
+        : "Akun";
 
+    // Jika belum login
+    about.hidden = !user;
+    logout.hidden = !user;
+
+    // Login hanya muncul ketika belum login
+    loginLink.hidden = !!user;
+});
   
 about.addEventListener("click", async () => {
   const user = auth.currentUser;
