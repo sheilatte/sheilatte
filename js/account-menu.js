@@ -287,12 +287,17 @@ about.addEventListener("click", async () => {
 
   logout.addEventListener("click", async () => {
     try {
-      await signOut(auth);
-      closePanel();
-      window.location.reload();
+        await signOut(auth);
+
+        sessionStorage.setItem("sheilatteAuthNotice", "logout");
+
+        window.location.href = isNested
+            ? "../index.html"
+            : "index.html";
+
     } catch (error) {
-      console.error(error);
-      alert("Logout gagal. Silakan coba lagi.");
+        console.error(error);
+        alert("Logout gagal. Silakan coba lagi.");
     }
-  });
+});
 }
