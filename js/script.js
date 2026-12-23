@@ -657,13 +657,14 @@ function openCustomization(product) {
 
     const isDrink = ["Kopi", "Non-Kopi", "Tea"].includes(product.category);
     const isCoffee = product.category === "Kopi";
-    const isTea = product.category === "Tea";
 
+    // Tampilkan atau sembunyikan pilihan berdasarkan kategori
     document.getElementById("sugarOptions").hidden = !isDrink;
     document.getElementById("iceOptions").hidden = !isDrink;
-    document.getElementById("blendOptions").hidden = !isCoffee;
     document.getElementById("milkOptions").hidden = !isDrink;
+    document.getElementById("blendOptions").hidden = !isCoffee;
 
+    // Reset pilihan sebelum modal ditampilkan
     customizationForm.reset();
 
     document.getElementById("customPrice").textContent =
