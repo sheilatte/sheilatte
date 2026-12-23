@@ -3008,3 +3008,76 @@ body.modal-open {
     display: none !important;
 }
 
+/* =========================
+   LOGIN & LOGOUT POPUP
+========================= */
+
+.auth-success-popup {
+    position: fixed;
+    top: 100px;
+    right: 25px;
+    z-index: 99999;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    min-width: 290px;
+    padding: 18px 22px;
+
+    background: #ffffff;
+    color: #35221b;
+
+    border-left: 5px solid #795039;
+    border-radius: 12px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+
+    opacity: 0;
+    transform: translateX(30px);
+    transition: all 0.4s ease;
+}
+
+.auth-success-popup.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.auth-popup-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    background: #795039;
+    color: white;
+
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.auth-success-popup strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.auth-success-popup p {
+    margin: 0;
+    font-size: 13px;
+    color: #777;
+}
+
+@media (max-width: 480px) {
+    .auth-success-popup {
+        top: 90px;
+        right: 12px;
+        left: 12px;
+        min-width: unset;
+    }
+}
