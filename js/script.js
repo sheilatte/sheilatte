@@ -106,24 +106,6 @@ observeReveal(document.querySelectorAll(
 ));
 
 // =====================
-// Back To Top Button
-// =====================
-
-const topButton = document.createElement("button");
-topButton.innerHTML = "↑";
-topButton.id = "topButton";
-topButton.setAttribute("aria-label", "Kembali ke atas");
-document.body.appendChild(topButton);
-
-window.addEventListener("scroll", () => {
-    topButton.classList.toggle("showTop", window.scrollY > 500);
-});
-
-topButton.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-});
-
-// =====================
 // Hero Parallax
 // =====================
 
