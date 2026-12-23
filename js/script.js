@@ -1145,3 +1145,45 @@ console.log(
     "%c☕ Welcome to Sheilatte",
     "color:#8B5E3C;font-size:20px;font-weight:bold"
 );
+
+
+// =====================
+// LOGIN & LOGOUT SUCCESS POPUP
+// =====================
+
+const authNotice = sessionStorage.getItem("sheilatteAuthNotice");
+
+if (authNotice) {
+    sessionStorage.removeItem("sheilatteAuthNotice");
+
+    const notice = document.createElement("div");
+    notice.className = "auth-success-popup";
+
+    notice.innerHTML = authNotice === "login"
+        ? `
+            <span class="auth-popup-icon">✓</span>
+            <div>
+                <strong>Login Berhasil!</strong>
+                <p>Selamat datang kembali di Sheilatte.</p>
+            </div>
+        `
+        : `
+            <span class="auth-popup-icon">✓</span>
+            <div>
+                <strong>Logout Berhasil!</strong>
+                <p>Terima kasih telah mengunjungi Sheilatte.</p>
+            </div>
+        `;
+
+    document.body.appendChild(notice);
+
+    setTimeout(() => {
+        notice.classList.add("show");
+    }, 100);
+
+    setTimeout(() => {
+        notice.classList.remove("show");
+
+        setTimeout(() => notice.remove(), 400);
+    }, 3500);
+}
