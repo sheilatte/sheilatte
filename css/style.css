@@ -3003,3 +3003,8 @@ body.modal-open {
     font-size: 14px;
 }
 
+/* Menyembunyikan pilihan yang tidak diperlukan */
+#customizationModal [hidden] {
+    display: none !important;
+}
+
