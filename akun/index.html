@@ -414,37 +414,34 @@ import {
       const button =
         document.getElementById("loginButton");
 
-      try {
+     try {
+    button.disabled = true;
+    button.textContent = "Memproses...";
 
-        button.disabled = true;
-        button.textContent = "Memproses...";
+    showMessage("Sedang login...");
 
-        showMessage("Sedang login...");
+    await signInWithEmailAndPassword(
+        auth,
+        email,
+        password
+    );
 
-        await signInWithEmailAndPassword(
-          auth,
-          email,
-          password
-        );
+    sessionStorage.setItem("sheilatteAuthNotice", "login");
 
-        sessionStorage.setItem("sheilatteLoginSuccess", "1");
-        window.location.href = "../index.html";
+    window.location.href = "../index.html";
 
-        showMessage("Login berhasil!", "success");
+} catch (error) {
 
-      } catch (error) {
+    console.error("Login error:", error);
 
-        console.error("Login error:", error);
+    showMessage(getErrorMessage(error), "error");
 
-        showMessage(getErrorMessage(error), "error");
+} finally {
 
-      } finally {
+    button.disabled = false;
+    button.textContent = "Login";
 
-        button.disabled = false;
-        button.textContent = "Login";
-
-      }
-
+}
     });
 
 
