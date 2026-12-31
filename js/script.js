@@ -750,9 +750,11 @@ customizationForm.addEventListener("submit", event => {
         });
     }
 
+    const productName = selectedProduct.name;
+    
     saveCart();
     closeCustomization();
-    showCartMessage(`${selectedProduct.name} ditambahkan ke keranjang.`);
+    showCartMessage(`${productName} ditambahkan ke keranjang.`);
 });
 
 // =====================
