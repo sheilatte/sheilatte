@@ -3410,3 +3410,19 @@ img {
         object-fit: contain;
     }
 }
+
+
+/* RESPONSIVE GRID MENU */
+@media (min-width: 769px) and (max-width: 992px) {
+    .menu-grid,
+    #productGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 993px) {
+    .menu-grid,
+    #productGrid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
