@@ -3369,3 +3369,44 @@ img {
     }
 }
 
+/* Memastikan kartu produk dan area gambar berwarna putih */
+.product-card {
+    background: #fff;
+    overflow: hidden;
+}
+
+.product-card .product-image {
+    width: 100%;
+    height: 240px;
+    padding: 0;
+    margin: 0;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-card .product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Tampilan tablet dan handphone */
+@media (max-width: 768px) {
+    .product-card .product-image {
+        width: 100%;
+        height: 220px;
+        background: #fff;
+    }
+
+    .product-card .product-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
