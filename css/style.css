@@ -3426,3 +3426,75 @@ img {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
+
+
+/* =====================================
+   FIX: KARTU MENU PUTIH DI SEMUA DEVICE
+===================================== */
+
+.menu-grid,
+#productGrid {
+    align-items: stretch;
+}
+
+/* Setiap kartu produk */
+.product-card {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+/* Area gambar produk */
+.product-image-wrap {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    width: 100%;
+}
+
+/* Bagian isi kartu produk */
+.product-info,
+.product-content,
+.product-details {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    box-sizing: border-box;
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 992px) {
+    .menu-grid,
+    #productGrid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .product-card {
+        background: #ffffff !important;
+        width: 100%;
+    }
+}
+
+/* Handphone */
+@media (max-width: 600px) {
+    .menu-grid,
+    #productGrid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product-card {
+        background: #ffffff !important;
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .product-image-wrap {
+        background: #ffffff !important;
+    }
+}
