@@ -3081,3 +3081,153 @@ body.modal-open {
         min-width: unset;
     }
 }
+
+
+/* =====================================
+   RESPONSIVE MOBILE - SHEILATTE
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* HP */
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    /* Area utama */
+    section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    /* Judul halaman */
+    h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    /* Filter kategori menu */
+    .category-filter,
+    .menu-filter,
+    .filter-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .category-filter button,
+    .menu-filter button,
+    .filter-buttons button {
+        font-size: 14px;
+        padding: 10px 17px;
+    }
+
+    /* Grid produk: 2 kolom di HP */
+    #productGrid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 14px;
+        width: 100%;
+        max-width: 100%;
+        padding: 10px 0 100px;
+        margin: 0 auto;
+    }
+
+    /* Kartu produk */
+    #productGrid > * {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
+
+    /* Gambar produk */
+    #productGrid img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 160px;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+    /* Isi kartu produk */
+    #productGrid h3 {
+        font-size: 16px;
+        line-height: 1.4;
+        overflow-wrap: break-word;
+    }
+
+    #productGrid p {
+        font-size: 13px;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+    }
+
+    #productGrid button {
+        max-width: 100%;
+        font-size: 12px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 35px 15px;
+        text-align: center;
+    }
+
+    footer .social {
+        justify-content: center;
+        gap: 22px;
+    }
+
+    /* Mencegah elemen melebar keluar layar */
+    .container,
+    .products,
+    .menu-section {
+        max-width: 100%;
+    }
+}
+
+/* HP sangat kecil */
+@media screen and (max-width: 380px) {
+
+    #productGrid {
+        gap: 10px;
+    }
+
+    #productGrid img {
+        height: 130px;
+    }
+
+    #productGrid h3 {
+        font-size: 14px;
+    }
+
+    #productGrid p {
+        font-size: 12px;
+    }
+}
+
